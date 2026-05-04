@@ -1,0 +1,31 @@
+/* User-app CSS variables — brand palette and ANSI safety colours */
+:root {
+  /* Brand colour palette — overridable by white-label store */
+  --c-brand-50:  238 242 255;
+  --c-brand-100: 224 231 255;
+  --c-brand-200: 199 210 254;
+  --c-brand-300: 165 180 252;
+  --c-brand-400: 129 140 248;
+  --c-brand-500: 99 102 241;
+  --c-brand-600: 79 70 229;
+  --c-brand-700: 67 56 202;
+  --c-brand-800: 55 48 163;
+  --c-brand-900: 49 46 129;
+
+  /* ANSI Z535 safety palette (fixed — do not change for dark mode) */
+  --ansi-danger:  186 12 47;
+  --ansi-warning: 255 121 0;
+  --ansi-caution: 255 209 0;
+  --ansi-safe:    0 132 61;
+  --ansi-notice:  0 114 206;
+  --ansi-vega:    139 92 246;
+}
+
+/* AppShell-scoped overrides so they don't bleed into the platform layout */
+.app-shell {
+  font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+.safe-pb { padding-bottom: env(safe-area-inset-bottom); }
+.safe-pt { padding-top: env(safe-area-inset-top); }

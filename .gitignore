@@ -1,0 +1,173 @@
+# ─────────────────────────────────────────────
+# Vision Platform — .gitignore
+# ─────────────────────────────────────────────
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Turbo cache
+.turbo/
+
+# Vite / bundler caches
+.vite/
+.cache/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# IDE / editor
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Claude / AI assistants
+.claude/
+.claude-code/
+.cursorignore
+.cursor/
+
+# npm lockfile (project uses pnpm)
+package-lock.json
+
+# Temp output / scratch text files
+vite-err.txt
+vite-out.txt
+*.out.txt
+*.err.txt
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Testing
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# ─────────────────────────────────────────────
+# Non-code assets (decks, docs, design files)
+# ─────────────────────────────────────────────
+*.pptx
+*.ppt
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.key
+*.pages
+*.numbers
+*.odt
+*.ods
+*.odp
+
+# Presentation / deck folders
+ppt/
+decks/
+presentations/
+docs-internal/
+
+# Screenshots & image dumps (keep code only)
+screenshots/
+screen-captures/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.webp
+*.avif
+*.heic
+
+# Video dumps / screen recordings
+*.mp4
+*.mov
+*.avi
+*.webm
+*.mkv
+*.flv
+*.m4v
+
+# Audio
+*.mp3
+*.wav
+*.aac
+*.flac
+*.ogg
+
+# Datasets / archives / model weights
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tflite
+*.bin
+*.h5
+*.pb
+*.caffemodel
+*.engine
+*.trt
+datasets/
+weights/
+checkpoints/
+
+# But KEEP images/videos that ship as part of the app code
+!apps/**/public/**
+!apps/**/src/**/*.svg
+!apps/**/src/**/*.png
+!apps/**/src/**/*.jpg
+!apps/**/src/**/*.webp
+!packages/**/src/**/*.svg
+!packages/**/src/**/*.png
+
+# Local review notes / scratch
+UI_REVIEW_NOTES.md
+SCRATCH.md
+NOTES.md
+TODO.md
+CHANGES.md
+*.draft.md
+
+# OS / misc
+*.bak
+*.tmp
+*.temp
+~$*

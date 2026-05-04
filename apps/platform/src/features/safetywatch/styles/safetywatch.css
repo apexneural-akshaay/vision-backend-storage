@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+/* ── SafetyWatch design tokens — scoped to .sw-root ── */
+.sw-root {
+  /* Colors */
+  --sw-red:    #E63946;
+  --sw-orange: #F4845F;
+  --sw-blue:   #457B9D;
+  --sw-green:  #2DC653;
+  --sw-purple: #8338EC;
+  --sw-amber:  #FFBA08;
+  --sw-teal:   #06D6A0;
+
+  /* Font families */
+  --sw-font-ui:   'Space Grotesk', system-ui, sans-serif;
+  --sw-font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  font-family: var(--sw-font-ui);
+  font-size: 12px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Dark theme (default) */
+.sw-root.sw-dark {
+  --sw-bg-0:      #0D0E12;
+  --sw-bg-1:      #13151A;
+  --sw-bg-2:      #1A1D24;
+  --sw-bg-3:      #22262F;
+  --sw-border:    rgba(255, 255, 255, 0.07);
+  --sw-text-1:    #F0F2F5;
+  --sw-text-2:    #9AA0AB;
+  --sw-text-3:    #5A6070;
+  --sw-grid-line: rgba(255, 255, 255, 0.06);
+  --sw-tick:      #888780;
+}
+
+/* Light theme */
+.sw-root.sw-light {
+  --sw-bg-0:      #F5F6F8;
+  --sw-bg-1:      #FFFFFF;
+  --sw-bg-2:      #ECEEF2;
+  --sw-bg-3:      #E2E5EB;
+  --sw-border:    rgba(0, 0, 0, 0.08);
+  --sw-text-1:    #0F1117;
+  --sw-text-2:    #4B5263;
+  --sw-text-3:    #9199A8;
+  --sw-grid-line: rgba(0, 0, 0, 0.05);
+  --sw-tick:      #888780;
+}
+
+/* ── Base reset inside sw-root ── */
+.sw-root * {
+  box-sizing: border-box;
+}
+
+.sw-root h1, .sw-root h2, .sw-root h3,
+.sw-root h4, .sw-root h5, .sw-root h6 {
+  margin: 0;
+}
+
+/* ── Mono utility ── */
+.sw-mono {
+  font-family: var(--sw-font-mono) !important;
+}
+
+/* ── Label utility ── */
+.sw-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ── Card ── */
+.sw-card {
+  background: var(--sw-bg-1);
+  border: 0.5px solid var(--sw-border);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+/* ── Scrollbar (red accent) ── */
+.sw-scroll-red::-webkit-scrollbar {
+  width: 4px;
+}
+.sw-scroll-red::-webkit-scrollbar-track {
+  background: transparent;
+}
+.sw-scroll-red::-webkit-scrollbar-thumb {
+  background: var(--sw-red);
+  border-radius: 2px;
+  opacity: 0.5;
+}
+
+/* ── Live pulse dot ── */
+@keyframes sw-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}
+.sw-pulse-dot {
+  animation: sw-pulse 2s ease-in-out infinite;
+}
+
+/* ── Severity bar width transition ── */
+.sw-bar-fill {
+  transition: width 0.5s ease;
+}
+
+/* ── Heatmap cell transitions ── */
+.sw-heat-cell {
+  transition: opacity 0.1s ease, transform 0.15s ease;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.sw-heat-cell:hover {
+  transform: scale(1.2);
+  z-index: 10;
+  position: relative;
+}
+
+/* ── Feed row animation ── */
+@keyframes sw-fade-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.sw-feed-row {
+  animation: sw-fade-in 0.25s ease;
+}
+
+/* ── Sensor cell stagger ── */
+@keyframes sw-cell-in {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* ── Tab underline active ── */
+.sw-tab-active {
+  border-bottom: 2px solid var(--sw-red);
+  color: var(--sw-text-1);
+}
+.sw-tab-inactive {
+  border-bottom: 2px solid transparent;
+  color: var(--sw-text-2);
+}
+.sw-tab-inactive:hover {
+  color: var(--sw-text-1);
+}
+
+/* ── Tooltip ── */
+.sw-tooltip {
+  position: absolute;
+  left: calc(100% + 8px);
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--sw-bg-3);
+  border: 0.5px solid var(--sw-border);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 11px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 100;
+  color: var(--sw-text-1);
+}

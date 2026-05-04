@@ -1,0 +1,16 @@
+{
+  "name": "vision-platform",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev --filter=platform",
+    "dev:backend": "turbo dev --filter=backend",
+    "dev:all": "turbo dev",
+    "build": "turbo build --filter=platform",
+    "build:backend": "turbo build --filter=backend",
+    "lint": "turbo lint --filter=platform"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}

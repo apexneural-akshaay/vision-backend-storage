@@ -1,0 +1,6 @@
+{
+  "server_url": "https://api.yourplatform.com",
+  "secret_token": "<PASTE_PLAIN_TOKEN_FROM_PLATFORM_DASHBOARD>",
+  "branch_id": "<PASTE_BRANCH_UUID>",
+  "mac_serial": "<HARDWARE_SERIAL_AUTO_DETECTED>"
+}

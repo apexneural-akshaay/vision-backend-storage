@@ -1,0 +1,55 @@
+# Dependencies (reinstalled inside Docker)
+node_modules
+**/node_modules
+
+# Build output
+dist
+**/dist
+build
+out
+
+# Caches
+.turbo
+.vite
+.cache
+**/.vite
+**/.cache
+
+# TypeScript incremental
+*.tsbuildinfo
+
+# Environment secrets
+.env
+.env.*
+
+# IDE / OS
+.idea
+.vscode
+.DS_Store
+*.swp
+*.swo
+Thumbs.db
+
+# Claude / AI
+.claude
+.claude-code
+.cursor
+
+# Logs
+*.log
+logs
+
+# Git
+.git
+.gitignore
+
+# Non-code assets (keep app public/ intact)
+ppt
+decks
+presentations
+docs-internal
+screenshots
+screen-captures
+datasets
+weights
+checkpoints
